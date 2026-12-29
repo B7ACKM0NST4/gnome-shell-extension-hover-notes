@@ -1,0 +1,526 @@
+# German translations for hover-notes package
+# German messages for hover-notes.
+# Copyright (C) 2026 THE hover-notes'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the hover-notes package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: hover-notes\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 23:10+0100\n"
+"PO-Revision-Date: 2026-12-29 13:27+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid ""
+"Hover me and start writing.\n"
+"Drag me by the top edge."
+msgstr "Fahr über mich und schreib los.\nAm oberen Rand kannst du mich verschieben."
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Display"
+msgstr "Anzeige"
+
+msgid "Corner of the plus button"
+msgstr "Ecke für den Plus-Knopf"
+
+msgid "Stack task pads"
+msgstr "Aufgabenblöcke stapeln"
+
+msgid "Keeps them in one pile that spreads out when you hover it"
+msgstr "Sie liegen auf einem Stapel, der sich beim Darüberfahren auffächert"
+
+msgid "Order of the cards"
+msgstr "Reihenfolge der Karten"
+
+msgid "Long index cards"
+msgstr "Lange Karteikarten"
+
+msgid "Always full size"
+msgstr "Immer in voller Größe"
+
+msgid "Turn off to shrink sticky notes and task pads when the pointer leaves"
+msgstr "Ausschalten, damit Haftnotizen und Aufgabenblöcke klein werden, sobald die Maus sie verlässt"
+
+msgid "Tilted notes"
+msgstr "Zettel schräg anzeigen"
+
+msgid "Turn off to show all notes straight"
+msgstr "Ausschalten, um alle Zettel gerade anzuzeigen"
+
+msgid "Sticky notes"
+msgstr "Haftnotizen"
+
+msgid "Task pads"
+msgstr "Aufgabenblöcke"
+
+msgid "Index cards"
+msgstr "Karteikarten"
+
+msgid "Edge flags"
+msgstr "Haftstreifen"
+
+msgid "Opening notes"
+msgstr "Zettel öffnen"
+
+msgid "Applies to notes on the desktop, in the card box and at the screen edge"
+msgstr "Gilt auf dem Desktop, im Karteikasten und am Bildschirmrand"
+
+msgid "Delay before opening"
+msgstr "Verzögerung beim Öffnen"
+
+msgid "How long the pointer rests on a note first, when hovering opens it"
+msgstr "So lange muss die Maus auf dem Zettel liegen, wenn er beim Darüberfahren aufgeht"
+
+msgid "Place of new notes"
+msgstr "Platz neuer Zettel"
+
+msgid ""
+"If the place is taken, the new note moves next to it. Does not apply to "
+"stacked task pads."
+msgstr "Ist der Platz belegt, rückt der neue Zettel daneben. Gilt nicht für gestapelte Aufgabenblöcke."
+
+msgid "Above windows"
+msgstr "Über den Fenstern"
+
+msgid ""
+"Otherwise a note hides while a window covers it. Each note can also be set "
+"on its own."
+msgstr "Sonst verschwindet ein Zettel, solange ein Fenster über ihm liegt. Jeder Zettel lässt sich auch einzeln einstellen."
+
+msgid "Opacity above windows"
+msgstr "Deckkraft über Fenstern"
+
+msgid "Open notes are always solid"
+msgstr "Offene Zettel sind immer voll sichtbar"
+
+msgid "Tabs at the screen edge"
+msgstr "Reiter am Bildschirmrand"
+
+msgid ""
+"Only a small tab is visible until you open the note. Hold Alt and drag a tab "
+"to move them."
+msgstr "Nur ein kleiner Reiter ist zu sehen, bis du den Zettel öffnest. Mit gedrückter Alt-Taste lassen sich die Reiter verschieben."
+
+msgid "Text on the tabs"
+msgstr "Text auf den Reitern"
+
+msgid "For edge flags without a choice of their own"
+msgstr "Für Haftstreifen ohne eigene Wahl"
+
+msgid "Number of letters"
+msgstr "Anzahl der Buchstaben"
+
+msgid "Effects"
+msgstr "Effekte"
+
+msgid "Shadows"
+msgstr "Schatten"
+
+msgid "Notes seem to float a little above the desktop"
+msgstr "Zettel wirken, als lägen sie leicht über dem Desktop"
+
+msgid "Animations"
+msgstr "Animationen"
+
+msgid "Notes glide, swing and lift; turned off, they change at once"
+msgstr "Zettel gleiten, pendeln und heben sich; ausgeschaltet wechseln sie sofort"
+
+msgid "Paper"
+msgstr "Papier"
+
+msgid "Handwriting"
+msgstr "Handschrift"
+
+msgid "Uses the font Patrick Hand"
+msgstr "Verwendet die Schrift Patrick Hand"
+
+msgid "Style"
+msgstr "Stil"
+
+msgid "Random"
+msgstr "Zufällig"
+
+msgid "For notes without a style of their own"
+msgstr "Für Zettel ohne eigenen Stil"
+
+msgid "Color of new notes"
+msgstr "Farbe neuer Zettel"
+
+msgid "Lines on new notes"
+msgstr "Linien auf neuen Zetteln"
+
+msgid "Line spacing"
+msgstr "Zeilenabstand"
+
+msgid "Applies to all notes"
+msgstr "Gilt für alle Zettel"
+
+msgid "Reminders"
+msgstr "Erinnerungen"
+
+msgid "Time of day"
+msgstr "Uhrzeit"
+
+msgid "Notes with a date remind you once a day from this hour"
+msgstr "Zettel mit Datum erinnern dich ab dieser Stunde einmal am Tag"
+
+msgid "Notes"
+msgstr "Notizen"
+
+msgid "New"
+msgstr "Neu"
+
+msgid "Hide all"
+msgstr "Alle ausblenden"
+
+msgid "Show all"
+msgstr "Alle einblenden"
+
+msgid "New sticky note"
+msgstr "Neue Haftnotiz"
+
+msgid "New task pad"
+msgstr "Neuer Aufgabenblock"
+
+msgid "New index card"
+msgstr "Neue Karteikarte"
+
+msgid "New edge flag"
+msgstr "Neuer Haftstreifen"
+
+msgid "On all workspaces"
+msgstr "Auf allen Arbeitsflächen"
+
+msgid "Only on this workspace"
+msgstr "Nur auf dieser Arbeitsfläche"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Really delete?"
+msgstr "Wirklich löschen?"
+
+msgid "Yellow"
+msgstr "Gelb"
+
+msgid "Pink"
+msgstr "Rosa"
+
+msgid "Green"
+msgstr "Grün"
+
+msgid "Blue"
+msgstr "Blau"
+
+msgid "Orange"
+msgstr "Orange"
+
+msgid "Purple"
+msgstr "Lila"
+
+msgid "White"
+msgstr "Weiß"
+
+msgid "Blank"
+msgstr "Blanko"
+
+msgid "Lined"
+msgstr "Liniert"
+
+msgid "Squared"
+msgstr "Kariert"
+
+msgid "Dotted"
+msgstr "Gepunktet"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "Top left"
+msgstr "Oben links"
+
+msgid "Top right"
+msgstr "Oben rechts"
+
+msgid "Bottom left"
+msgstr "Unten links"
+
+msgid "Bottom right"
+msgstr "Unten rechts"
+
+msgid "Right edge"
+msgstr "Rechter Rand"
+
+msgid "Left edge"
+msgstr "Linker Rand"
+
+msgid "Top edge"
+msgstr "Oberer Rand"
+
+msgid "Bottom edge"
+msgstr "Unterer Rand"
+
+msgid "First letter"
+msgstr "Anfangsbuchstabe"
+
+msgid "Some letters"
+msgstr "Einige Buchstaben"
+
+msgid "Whole title"
+msgstr "Ganzer Titel"
+
+msgid "Card grows"
+msgstr "Karte wird größer"
+
+msgid "Scroll with a scrollbar"
+msgstr "Scrollen mit Balken"
+
+msgid "Scroll without a scrollbar"
+msgstr "Scrollen ohne Balken"
+
+msgid "Own order"
+msgstr "Eigene Reihenfolge"
+
+msgid "Alphabetical"
+msgstr "Alphabetisch"
+
+msgid "By number in the title"
+msgstr "Nach Zahl im Titel"
+
+msgid "By hovering"
+msgstr "Beim Darüberfahren"
+
+msgid "By clicking"
+msgstr "Per Klick"
+
+msgid "First free spot"
+msgstr "Erster freier Platz"
+
+msgid "Center"
+msgstr "Mitte"
+
+msgid "Reminder: last day"
+msgstr "Erinnerung: letzter Tag"
+
+msgid "Reminder"
+msgstr "Erinnerung"
+
+msgid "Empty note"
+msgstr "Leere Notiz"
+
+msgid "Task due today"
+msgstr "Aufgabe heute fällig"
+
+msgid "Task overdue"
+msgstr "Aufgabe überfällig"
+
+msgid "Classic"
+msgstr "Klassisch"
+
+msgid "Kraft paper"
+msgstr "Packpapier"
+
+msgid "Notebook page"
+msgstr "Blockblatt"
+
+msgid "Washi tape"
+msgstr "Klebeband"
+
+msgid "Parchment"
+msgstr "Pergament"
+
+msgid "Chalkboard"
+msgstr "Schultafel"
+
+msgid "Blueprint"
+msgstr "Bauplan"
+
+msgid "New task, then Enter"
+msgstr "Neue Aufgabe, dann Enter"
+
+msgid "overdue since {date}"
+msgstr "überfällig seit {date}"
+
+msgid "due today"
+msgstr "heute fällig"
+
+msgid "due {date}"
+msgstr "fällig {date}"
+
+msgid "Delete task"
+msgstr "Aufgabe löschen"
+
+msgid "Move task"
+msgstr "Aufgabe verschieben"
+
+msgid "{count} due"
+msgid_plural "{count} due"
+msgstr[0] "{count} fällig"
+msgstr[1] "{count} fällig"
+
+msgid "Tasks"
+msgstr "Aufgaben"
+
+msgid "{count} open"
+msgid_plural "{count} open"
+msgstr[0] "{count} offen"
+msgstr[1] "{count} offen"
+
+msgid "All done"
+msgstr "Alles erledigt"
+
+msgid "No priority"
+msgstr "Keine Priorität"
+
+msgid "Low priority"
+msgstr "Niedrige Priorität"
+
+msgid "Medium priority"
+msgstr "Mittlere Priorität"
+
+msgid "High priority"
+msgstr "Hohe Priorität"
+
+msgid "As in settings"
+msgstr "Wie eingestellt"
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Fewer letters"
+msgstr "Weniger Buchstaben"
+
+msgid "More letters"
+msgstr "Mehr Buchstaben"
+
+msgid "Letters: {count}"
+msgstr "Buchstaben: {count}"
+
+msgid "Color"
+msgstr "Farbe"
+
+msgid "Lines"
+msgstr "Linien"
+
+msgid "Text on the tab"
+msgstr "Text auf dem Reiter"
+
+msgid "Important"
+msgstr "Wichtig"
+
+msgid "Remind me until a date"
+msgstr "Bis zu einem Datum erinnern"
+
+msgid "No reminder"
+msgstr "Keine Erinnerung"
+
+msgid "One day earlier"
+msgstr "Einen Tag früher"
+
+msgid "One day later"
+msgstr "Einen Tag später"
+
+msgid "One week later"
+msgstr "Eine Woche später"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Due date"
+msgstr "Fälligkeit"
+
+msgid "No due date"
+msgstr "Keine Fälligkeit"
+
+msgid "Move left"
+msgstr "Ausrücken"
+
+msgid "Make subtask"
+msgstr "Zum Unterpunkt machen"
+
+msgid "Add subtask"
+msgstr "Unterpunkt anlegen"
+
+msgid "Keep"
+msgstr "Behalten"
+
+msgid "Save and load notes"
+msgstr "Notizen speichern und laden"
+
+msgid "You choose which notes to include"
+msgstr "Du wählst aus, welche Notizen dabei sind"
+
+msgid "Save to a file"
+msgstr "In einer Datei speichern"
+
+msgid "As a backup or for another computer"
+msgstr "Als Sicherung oder für einen anderen Computer"
+
+msgid "Save…"
+msgstr "Speichern …"
+
+msgid "Save notes"
+msgstr "Notizen speichern"
+
+msgid "There are no notes yet"
+msgstr "Es gibt noch keine Notizen"
+
+msgid "Load from a file"
+msgstr "Aus einer Datei laden"
+
+msgid "Loaded notes are added, nothing is overwritten"
+msgstr "Geladene Notizen kommen dazu, nichts wird überschrieben"
+
+msgid "Load…"
+msgstr "Laden …"
+
+msgid "Hover Notes files"
+msgstr "Hover-Notes-Dateien"
+
+msgid "Saved notes: {count}"
+msgstr "Gespeicherte Notizen: {count}"
+
+msgid "Could not save: {reason}"
+msgstr "Speichern fehlgeschlagen: {reason}"
+
+msgid "Load notes"
+msgstr "Notizen laden"
+
+msgid "This file contains no notes"
+msgstr "Diese Datei enthält keine Notizen"
+
+msgid "Load"
+msgstr "Laden"
+
+msgid "Loaded notes: {count}"
+msgstr "Geladene Notizen: {count}"
+
+msgid "Could not load: {reason}"
+msgstr "Laden fehlgeschlagen: {reason}"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "{count} of {total} selected"
+msgstr "{count} von {total} ausgewählt"
+
+msgid "All notes"
+msgstr "Alle Notizen"
+
+msgid "Tasks: {count}"
+msgstr "Aufgaben: {count}"
+
+msgid "Already there"
+msgstr "Schon vorhanden"
+
+msgid "Already there with other content"
+msgstr "Schon vorhanden, mit anderem Inhalt"

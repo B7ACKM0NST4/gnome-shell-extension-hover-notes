@@ -1,0 +1,10 @@
+{
+  "uuid": "hover-notes@b7ackm0nst4",
+  "name": "Hover Notes",
+  "description": "Paper notes on your desktop that open when you hover them: sticky notes, a task pad, index cards and edge flags.",
+  "shell-version": ["46", "50"],
+  "settings-schema": "org.gnome.shell.extensions.hover-notes",
+  "version-name": "0.1",
+  "url": "https://github.com/B7ACKM0NST4/gnome-shell-extension-hover-notes",
+  "gettext-domain": "hover-notes"
+}

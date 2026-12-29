@@ -1,0 +1,526 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the hover-notes package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: hover-notes\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 23:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+msgid ""
+"Hover me and start writing.\n"
+"Drag me by the top edge."
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Display"
+msgstr ""
+
+msgid "Corner of the plus button"
+msgstr ""
+
+msgid "Stack task pads"
+msgstr ""
+
+msgid "Keeps them in one pile that spreads out when you hover it"
+msgstr ""
+
+msgid "Order of the cards"
+msgstr ""
+
+msgid "Long index cards"
+msgstr ""
+
+msgid "Always full size"
+msgstr ""
+
+msgid "Turn off to shrink sticky notes and task pads when the pointer leaves"
+msgstr ""
+
+msgid "Tilted notes"
+msgstr ""
+
+msgid "Turn off to show all notes straight"
+msgstr ""
+
+msgid "Sticky notes"
+msgstr ""
+
+msgid "Task pads"
+msgstr ""
+
+msgid "Index cards"
+msgstr ""
+
+msgid "Edge flags"
+msgstr ""
+
+msgid "Opening notes"
+msgstr ""
+
+msgid "Applies to notes on the desktop, in the card box and at the screen edge"
+msgstr ""
+
+msgid "Delay before opening"
+msgstr ""
+
+msgid "How long the pointer rests on a note first, when hovering opens it"
+msgstr ""
+
+msgid "Place of new notes"
+msgstr ""
+
+msgid ""
+"If the place is taken, the new note moves next to it. Does not apply to "
+"stacked task pads."
+msgstr ""
+
+msgid "Above windows"
+msgstr ""
+
+msgid ""
+"Otherwise a note hides while a window covers it. Each note can also be set "
+"on its own."
+msgstr ""
+
+msgid "Opacity above windows"
+msgstr ""
+
+msgid "Open notes are always solid"
+msgstr ""
+
+msgid "Tabs at the screen edge"
+msgstr ""
+
+msgid ""
+"Only a small tab is visible until you open the note. Hold Alt and drag a tab "
+"to move them."
+msgstr ""
+
+msgid "Text on the tabs"
+msgstr ""
+
+msgid "For edge flags without a choice of their own"
+msgstr ""
+
+msgid "Number of letters"
+msgstr ""
+
+msgid "Effects"
+msgstr ""
+
+msgid "Shadows"
+msgstr ""
+
+msgid "Notes seem to float a little above the desktop"
+msgstr ""
+
+msgid "Animations"
+msgstr ""
+
+msgid "Notes glide, swing and lift; turned off, they change at once"
+msgstr ""
+
+msgid "Paper"
+msgstr ""
+
+msgid "Handwriting"
+msgstr ""
+
+msgid "Uses the font Patrick Hand"
+msgstr ""
+
+msgid "Style"
+msgstr ""
+
+msgid "Random"
+msgstr ""
+
+msgid "For notes without a style of their own"
+msgstr ""
+
+msgid "Color of new notes"
+msgstr ""
+
+msgid "Lines on new notes"
+msgstr ""
+
+msgid "Line spacing"
+msgstr ""
+
+msgid "Applies to all notes"
+msgstr ""
+
+msgid "Reminders"
+msgstr ""
+
+msgid "Time of day"
+msgstr ""
+
+msgid "Notes with a date remind you once a day from this hour"
+msgstr ""
+
+msgid "Notes"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "Hide all"
+msgstr ""
+
+msgid "Show all"
+msgstr ""
+
+msgid "New sticky note"
+msgstr ""
+
+msgid "New task pad"
+msgstr ""
+
+msgid "New index card"
+msgstr ""
+
+msgid "New edge flag"
+msgstr ""
+
+msgid "On all workspaces"
+msgstr ""
+
+msgid "Only on this workspace"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Really delete?"
+msgstr ""
+
+msgid "Yellow"
+msgstr ""
+
+msgid "Pink"
+msgstr ""
+
+msgid "Green"
+msgstr ""
+
+msgid "Blue"
+msgstr ""
+
+msgid "Orange"
+msgstr ""
+
+msgid "Purple"
+msgstr ""
+
+msgid "White"
+msgstr ""
+
+msgid "Blank"
+msgstr ""
+
+msgid "Lined"
+msgstr ""
+
+msgid "Squared"
+msgstr ""
+
+msgid "Dotted"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Top left"
+msgstr ""
+
+msgid "Top right"
+msgstr ""
+
+msgid "Bottom left"
+msgstr ""
+
+msgid "Bottom right"
+msgstr ""
+
+msgid "Right edge"
+msgstr ""
+
+msgid "Left edge"
+msgstr ""
+
+msgid "Top edge"
+msgstr ""
+
+msgid "Bottom edge"
+msgstr ""
+
+msgid "First letter"
+msgstr ""
+
+msgid "Some letters"
+msgstr ""
+
+msgid "Whole title"
+msgstr ""
+
+msgid "Card grows"
+msgstr ""
+
+msgid "Scroll with a scrollbar"
+msgstr ""
+
+msgid "Scroll without a scrollbar"
+msgstr ""
+
+msgid "Own order"
+msgstr ""
+
+msgid "Alphabetical"
+msgstr ""
+
+msgid "By number in the title"
+msgstr ""
+
+msgid "By hovering"
+msgstr ""
+
+msgid "By clicking"
+msgstr ""
+
+msgid "First free spot"
+msgstr ""
+
+msgid "Center"
+msgstr ""
+
+msgid "Reminder: last day"
+msgstr ""
+
+msgid "Reminder"
+msgstr ""
+
+msgid "Empty note"
+msgstr ""
+
+msgid "Task due today"
+msgstr ""
+
+msgid "Task overdue"
+msgstr ""
+
+msgid "Classic"
+msgstr ""
+
+msgid "Kraft paper"
+msgstr ""
+
+msgid "Notebook page"
+msgstr ""
+
+msgid "Washi tape"
+msgstr ""
+
+msgid "Parchment"
+msgstr ""
+
+msgid "Chalkboard"
+msgstr ""
+
+msgid "Blueprint"
+msgstr ""
+
+msgid "New task, then Enter"
+msgstr ""
+
+msgid "overdue since {date}"
+msgstr ""
+
+msgid "due today"
+msgstr ""
+
+msgid "due {date}"
+msgstr ""
+
+msgid "Delete task"
+msgstr ""
+
+msgid "Move task"
+msgstr ""
+
+msgid "{count} due"
+msgid_plural "{count} due"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Tasks"
+msgstr ""
+
+msgid "{count} open"
+msgid_plural "{count} open"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "All done"
+msgstr ""
+
+msgid "No priority"
+msgstr ""
+
+msgid "Low priority"
+msgstr ""
+
+msgid "Medium priority"
+msgstr ""
+
+msgid "High priority"
+msgstr ""
+
+msgid "As in settings"
+msgstr ""
+
+msgid "Auto"
+msgstr ""
+
+msgid "Fewer letters"
+msgstr ""
+
+msgid "More letters"
+msgstr ""
+
+msgid "Letters: {count}"
+msgstr ""
+
+msgid "Color"
+msgstr ""
+
+msgid "Lines"
+msgstr ""
+
+msgid "Text on the tab"
+msgstr ""
+
+msgid "Important"
+msgstr ""
+
+msgid "Remind me until a date"
+msgstr ""
+
+msgid "No reminder"
+msgstr ""
+
+msgid "One day earlier"
+msgstr ""
+
+msgid "One day later"
+msgstr ""
+
+msgid "One week later"
+msgstr ""
+
+msgid "Done"
+msgstr ""
+
+msgid "Due date"
+msgstr ""
+
+msgid "No due date"
+msgstr ""
+
+msgid "Move left"
+msgstr ""
+
+msgid "Make subtask"
+msgstr ""
+
+msgid "Add subtask"
+msgstr ""
+
+msgid "Keep"
+msgstr ""
+
+msgid "Save and load notes"
+msgstr ""
+
+msgid "You choose which notes to include"
+msgstr ""
+
+msgid "Save to a file"
+msgstr ""
+
+msgid "As a backup or for another computer"
+msgstr ""
+
+msgid "Save…"
+msgstr ""
+
+msgid "Save notes"
+msgstr ""
+
+msgid "There are no notes yet"
+msgstr ""
+
+msgid "Load from a file"
+msgstr ""
+
+msgid "Loaded notes are added, nothing is overwritten"
+msgstr ""
+
+msgid "Load…"
+msgstr ""
+
+msgid "Hover Notes files"
+msgstr ""
+
+msgid "Saved notes: {count}"
+msgstr ""
+
+msgid "Could not save: {reason}"
+msgstr ""
+
+msgid "Load notes"
+msgstr ""
+
+msgid "This file contains no notes"
+msgstr ""
+
+msgid "Load"
+msgstr ""
+
+msgid "Loaded notes: {count}"
+msgstr ""
+
+msgid "Could not load: {reason}"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "{count} of {total} selected"
+msgstr ""
+
+msgid "All notes"
+msgstr ""
+
+msgid "Tasks: {count}"
+msgstr ""
+
+msgid "Already there"
+msgstr ""
+
+msgid "Already there with other content"
+msgstr ""
